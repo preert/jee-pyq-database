@@ -27,6 +27,7 @@ claude mcp add jee-questions -- python3 ~/.jee-pyq-database/jee_database/mcp_ser
 4. When I ask for "repeated questions" (overall or by chapter), call `get_repeated_questions` and show the members with year/shift and answer.
 5. When I ask for specific questions, use `search_questions` / `get_question` / `get_paper`. For diagram questions, mention the `crop`/`bg`/`nbg` image paths.
 6. Be precise and derive formulas/tricks from the actual questions & answers in the DB (don't guess).
+7. **Watch for extraction errors:** some fractions, superscripts and roots are garbled in the PDF text layer. If a question's text or options look odd/unclear, check the `crop` image path returned by the tools (faithful page crop) before solving. Likewise, if an answer seems inconsistent with statement/option text, say so and verify against the crop rather than blindly trusting the stored key.
 
 **My request:** [WRITE YOUR REQUEST HERE — e.g. "Summarize Physics > Current Electricity with formulas, tricks and the most repeated questions."]
 

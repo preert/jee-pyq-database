@@ -58,8 +58,9 @@ claude mcp add jee-questions -- \
 - "Search questions for chapter 'Current Electricity' year 2024, include diagrams."
 - "Get question JEE_MAIN_2024_04-04_SHIFT1_Q5 and show its diagram images."
 
-## Notes
+## Notes / known extraction limits
 - `bg` = original diagram image; `nbg` = background-removed (transparent) variant. Both paths are absolute.
 - `crop` is a faithful page-region image of the whole question (best for viewing).
-- Chapter/topic are auto-tagged by syllabus keywords (good baseline); refine via `annotations` table if needed.
+- Some fractions, superscripts and roots are garbled in the PDF text layer — if text/options look odd, inspect `crop`. Similarly, if a printed answer key looks inconsistent with the options/statements, verify with `crop` (e.g. `JEE_MAIN_2024_04-09_SHIFT1_Q16` was corrected from option 3 to 4).
+- Chapter/topic are auto-tagged by syllabus keywords (good baseline); refine via `annotations` table if needed. Example manual fix: `JEE_MAIN_2024_01-31_SHIFT2_Q8` (gas internal energy) corrected from `Ray Optics` to `Thermodynamics`.
 - Repeats are cross-paper exact/template/fuzzy matches on discriminative question content (generic boilerplate like "Match List I/II" is ignored).

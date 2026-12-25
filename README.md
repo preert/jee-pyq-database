@@ -62,7 +62,9 @@ python jee_database/scripts/build_database.py --zip "JEE Main 2024 (04 Apr Shift
 python jee_database/scripts/refresh_repeats.py
 ```
 
-## Notes
+## Notes / known extraction limits
 - `bg` = original diagram; `nbg` = background-removed (transparent). `crop` = faithful question-region image.
 - Chapter/topic are auto-tagged by syllabus keywords (baseline; refinable via `annotations` table).
-- Repeats are conservative cross-paper matches on discriminative content (image-only boilerplate filtered). 
+- Repeats are conservative cross-paper matches on discriminative content (image-only boilerplate filtered).
+- Some fractions, superscripts and roots are garbled in the PDF text layer. **If a question's text/options look odd, always inspect its `crop` image** (the faithful page crop) before solving. Claude's MCP tools (`search_questions`, `get_question`, `chapter_summary`) return both `question_text` and `crop`, and image paths for diagrams.
+- Answer keys are parsed from the paper's printed key; if a key entry looks inconsistent with the options/statements (e.g. a statement-based MCQ), verify with the `crop` and correct the DB if needed.
