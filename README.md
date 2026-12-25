@@ -60,7 +60,10 @@ pip install pymupdf pillow pytesseract
 python jee_database/scripts/build_database.py --zip "JEE Main 2024 (04 Apr Shift 1) Previous Year Paper with Answer Keys - MathonGo.zip"
 # refresh repeats only (no OCR):
 python jee_database/scripts/refresh_repeats.py
+# re-apply verified manual corrections after any rebuild:
+python jee_database/scripts/apply_corrections.py
 ```
+Verified corrections live in `jee_database/data/corrections.json` (e.g. `JEE_MAIN_2024_04-09_SHIFT1_Q16` answer → 4; `JEE_MAIN_2024_01-31_SHIFT2_Q8` chapter → Thermodynamics) and are applied to the DB, JSONL exports and site payload.
 
 ## Notes / known extraction limits
 - `bg` = original diagram; `nbg` = background-removed (transparent). `crop` = faithful question-region image.

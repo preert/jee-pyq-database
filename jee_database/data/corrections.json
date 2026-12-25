@@ -1,0 +1,15 @@
+{
+  "description": "Manual verified corrections applied after PDF extraction (run scripts/apply_corrections.py after any rebuild).",
+  "corrections": [
+    {
+      "question_id": "JEE_MAIN_2024_04-09_SHIFT1_Q16",
+      "fields": {"answer": "4"},
+      "reason": "Concave lens statements: Statement I false, Statement II true -> option 4 (printed key parsed as 3)."
+    },
+    {
+      "question_id": "JEE_MAIN_2024_01-31_SHIFT2_Q8",
+      "fields": {"chapter": "Thermodynamics"},
+      "reason": "Gas mixture internal energy (degrees of freedom) mis-tagged as Ray Optics by syllabus keyword heuristic."
+    }
+  ]
+}
