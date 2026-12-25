@@ -6,11 +6,11 @@ Copy the prompt below into Claude Code (or Claude Desktop with the MCP connected
 
 ## The prompt
 
-You have access to a local JEE Main previous-year-question database via the MCP server `jee-questions` (repo: https://github.com/Latestinssan/jee-pyq-database, local clone: `~/.jee-pyq-database`, DB: `~/.jee-pyq-database/jee_database/data/jee_questions.db`).
+You have access to a local JEE Main previous-year-question database via the MCP server `jee-questions` (repo: https://github.com/preert/jee-pyq-database, local clone: `~/.jee-pyq-database`, DB: `~/.jee-pyq-database/jee_database/data/jee_questions.db`).
 
 **If the `jee-questions` MCP/tools are NOT available, install it yourself first (then tell me to restart the session) by running:**
 ```bash
-git clone https://github.com/Latestinssan/jee-pyq-database.git ~/.jee-pyq-database 2>/dev/null || git -C ~/.jee-pyq-database pull
+git clone https://github.com/preert/jee-pyq-database.git ~/.jee-pyq-database 2>/dev/null || git -C ~/.jee-pyq-database pull
 claude mcp add jee-questions -- python3 ~/.jee-pyq-database/jee_database/mcp_server/server.py
 ```
 (If `claude mcp add` isn't available, add this to `~/Library/Application Support/Claude/claude_desktop_config.json` under `mcpServers` and ask me to restart Claude Desktop:

@@ -14,7 +14,7 @@ A ready-to-query database of **JEE Main previous-year questions** (27 papers, 20
 
 ## 1-line install for Claude Code (MCP)
 ```bash
-git clone https://github.com/Latestinssan/jee-pyq-database.git ~/.jee-pyq-database && \
+git clone https://github.com/preert/jee-pyq-database.git ~/.jee-pyq-database && \
 claude mcp add jee-questions -- python3 ~/.jee-pyq-database/jee_database/mcp_server/server.py
 ```
 
