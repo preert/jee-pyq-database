@@ -1,0 +1,87 @@
+Q1. The angle between vector 
+ and the resultant of 
+ and 
+ is :
+(1)
+(2)
+(3)
+(4)
+Q2. Time periods of oscillation of the same simple pendulum measured using four different measuring clocks were
+recorded as 
+ and 
+. The arithmetic mean of these readings in correct significant figure
+is :
+(1)
+(2)
+(3)
+(4)
+Q3. If 
+ be the gravitational constant and  be the energy density then which of the following quantity have the
+dimensions as that of the 
+ :
+(1) pressure gradient per unit mass
+(2) Gravitational potential
+(3) Energy per unit mass
+(4) Force per unit mass
+Q4. A wooden block of mass 
+ rests on a soft horizontal floor. When an iron cylinder of mass 
+ is placed on
+the top of the block, the floor yields and the block and the cylinder together go down with an acceleration of
+. The action force of the system on the floor is equal to:
+(1)
+(2)
+(3)
+(4)
+Q5. A body of mass 
+ is lifted to a height of 
+ from the ground in the two different ways as shown in the
+figures. The ratio of work done against the gravity in both the respective cases, will be :
+(1)
+(2)
+(3)
+(4)
+Q6. Ratio of radius of gyration of a hollow sphere to that of a solid cylinder of equal mass, for moment of Inertia
+about their diameter axis 
+ as shown in figure is 
+. The value of  is :
+(1)
+(2)
+(3)
+(4)
+ →Q
+(2 →Q + 2 →P)
+(2 →Q −2 →P)
+tan−1 (2 →Q−2 →P)
+2 →Q+2 →P
+0∘
+tan−1(P/Q)
+tan−1(2Q/P)
+4.62 s, 4.632 s, 4.6 s
+4.64 s
+5 s
+4.623 s
+4.6 s
+4.62 s
+G
+u
+√uG
+5 kg
+25 kg
+0.1 ms−2
+196 N
+291 N
+294 N
+297 N
+50 kg
+20 m
+1 : 2
+√3 : 2
+2 : 1
+1 : 1
+AB
+√8/x
+x
+51
+34
+17
+67

@@ -1,0 +1,104 @@
+Q1. If 
+ is the permittivity of free space and  is the electric field, then 
+ has the dimensions :
+(1)
+(2)
+(3)
+(4)
+Q2. The angle of projection for a projectile to have same horizontal range and maximum height is :
+(1)
+(2)
+(3)
+(4)
+Q3. A given object takes  times the time to slide down 
+ rough inclined plane as it takes the time to slide down
+an identical perfectly smooth 
+ inclined plane. The coefficient of kinetic friction between the object and the
+surface of inclined plane is :
+(1)
+(2)
+(3)
+(4)
+Q4. A thin circular disc of mass 
+ and radius  is rotating in a horizontal plane about an axis passing through its
+centre and perpendicular to its plane with angular velocity . If another disc of same dimensions but of mass
+ is placed gently on the first disc co-axially, then the new angular velocity of the system is :
+(1)
+(2)
+(3)
+(4)
+Q5.
+ A block is simply released from the top of
+an inclined plane as shown in the figure above. The maximum compression in the spring when the block hits the
+spring is :
+(1)
+(2)
+(3)
+(4)
+Q6. Two satellite  and  go round a planet in circular orbits having radii 
+ and  respectively. If the speed of 
+is 
+, the speed of  will be :
+(1)
+(2)
+(3)
+(4)
+Q7. A cube of ice floats partly in water and partly in kerosene oil. The ratio of volume of ice immersed in water to
+that in kerosene oil (specific gravity of Kerosene oil 
+, specific gravity of ice 
+)
+ 
+ ϵ0
+E
+ϵ0E2
+[M−1 L−3 T4 A2]
+[ML2 T−2]
+[M∘L−2TA]
+[ML−1 T−2]
+tan−1(4)
+tan−1 ( 1
+4 )
+tan−1 ( 1
+2 )
+tan−1(2)
+n
+45∘
+45∘
+√1 −
+1
+n2
+1 −n2
+1 −
+1
+n2
+√1 −n2
+M
+R
+ω
+M/2
+3
+2 ω
+5
+4 ω
+2
+3 ω
+4
+5 ω
+√6 m
+√5 m
+1 m
+2 m
+A
+B
+4R
+R
+A
+3v
+B
+3v
+6v
+4
+3 v
+12v
+= 0.8
+= 0.9

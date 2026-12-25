@@ -1,0 +1,80 @@
+Q1. Applying the principle of homogeneity of dimensions, determine which one is correct, where  is time period,
+ is gravitational constant, 
+ is mass,  is radius of orbit.
+(1)
+(2)
+(3)
+(4)
+Q2. A cyclist starts from the point  of a circular ground of radius 
+ and travels along its circumference to the
+point . The displacement of a cyclist is: 
+(1)
+(2)
+(3)
+(4)
+Q3. A 
+ brick begins to slide over a surface which is inclined at an angle of 
+ with respect to horizontal axis.
+The co-efficient of static friction between their surfaces is:
+(1)
+(2)
+(3)
+(4)
+Q4. A body of 
+ slides from rest along the curve of vertical circle from point  to  in friction less path. The
+velocity of the body at  is: 
+(1)
+(2)
+(3)
+(4)
+Q5. A 
+ body placed at 
+ distance from surface of earth experiences gravitational pull of :
+(1)
+(2)
+(3)
+(4)
+Q6. Correct formula for height of a satellite from earths surface is:
+ 
+ T
+G
+M
+r
+T 2 = 4π2r2
+GM
+T 2 =
+4π2r
+GM 2
+T 2 = 4π2r3
+GM
+T 2 = 4π2r3
+P
+2 km
+S
+√8 km
+8 km
+6 km
+4 km
+2 kg
+45∘
+1.7
+1
+√3
+0.5
+1
+m kg
+A
+B
+B
+ (given, R = 14 m, g = 10 m/s2 and √2 = 1.4 ) 
+16.7 m/s
+19.8 m/s
+10.6 m/s
+21.9 m/s
+90 kg
+2R
+ ( R =  Radius of earth, g = 10 m s−2 ) 
+100 N
+300 N
+225 N
+120 N

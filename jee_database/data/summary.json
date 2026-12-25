@@ -1,0 +1,31 @@
+{
+  "generated": "2026-12-25 18:34",
+  "papers": 27,
+  "total_questions": 2280,
+  "with_answers": 2280,
+  "by_subject": {
+    "Physics": 760,
+    "Chemistry": 760,
+    "Mathematics": 760
+  },
+  "by_type": {
+    "MCQ": 1620,
+    "Numerical": 660
+  },
+  "by_year": {
+    "2024": 1530,
+    "2025": 750
+  },
+  "diagram_based": 598,
+  "options_are_diagrams": 90,
+  "diagram_images": 713,
+  "repeat_groups": 10,
+  "repeated_questions": 20,
+  "chapters_tagged": 1596,
+  "build_seconds": 69.4,
+  "exports": {
+    "mcq": 1187,
+    "numerical": 495,
+    "diagram_based": 598
+  }
+}

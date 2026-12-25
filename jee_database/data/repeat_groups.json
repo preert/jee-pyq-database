@@ -1,0 +1,195 @@
+[
+  {
+    "group_id": "RG0001",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Physics",
+    "representative": "JEE_MAIN_2024_01-27_SHIFT1_Q6",
+    "members": [
+      "JEE_MAIN_2024_01-27_SHIFT1_Q6",
+      "JEE_MAIN_2025_01-24_SHIFT2_Q50"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_01-27_SHIFT1",
+      "JEE_MAIN_2025_01-24_SHIFT2"
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "sample_text": "The acceleration due to gravity on the surface of earth is g. If the diameter of earth reduces to half of its original\nvalue and mass remains constant, then acceleration due to gravity on the surface of earth would be:\n(1) 4g (2) 2g\n(3) 2g (4) 4g"
+  },
+  {
+    "group_id": "RG0002",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Physics",
+    "representative": "JEE_MAIN_2024_01-27_SHIFT2_Q8",
+    "members": [
+      "JEE_MAIN_2024_01-27_SHIFT2_Q8",
+      "JEE_MAIN_2024_04-05_SHIFT2_Q8"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_01-27_SHIFT2",
+      "JEE_MAIN_2024_04-05_SHIFT2"
+    ],
+    "years": [
+      2024
+    ],
+    "sample_text": "During an adiabatic process, the pressure of a gas is found to be proportional to the cube of its absolute\ntemperature. The ratio of 𝐶𝑝𝐶𝑣 for the gas is:\n(1) 5 (2) 3\n(3) 37 (4) 29\n5 7"
+  },
+  {
+    "group_id": "RG0003",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Chemistry",
+    "representative": "JEE_MAIN_2024_01-27_SHIFT2_Q34",
+    "members": [
+      "JEE_MAIN_2024_01-27_SHIFT2_Q34",
+      "JEE_MAIN_2024_04-09_SHIFT1_Q38"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_01-27_SHIFT2",
+      "JEE_MAIN_2024_04-09_SHIFT1"
+    ],
+    "years": [
+      2024
+    ],
+    "sample_text": "The order of relative stability of the contributing structure is:\nChoose the correct answer from the options given below:\n(1) I > II > III (2) II > I > III\n(3) I = II = III (4) III > II > I"
+  },
+  {
+    "group_id": "RG0004",
+    "type": "exact",
+    "size": 2,
+    "subject": "Chemistry",
+    "representative": "JEE_MAIN_2024_01-29_SHIFT1_Q43",
+    "members": [
+      "JEE_MAIN_2024_01-29_SHIFT1_Q43",
+      "JEE_MAIN_2024_01-30_SHIFT1_Q47"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_01-29_SHIFT1",
+      "JEE_MAIN_2024_01-30_SHIFT1"
+    ],
+    "years": [
+      2024
+    ],
+    "sample_text": "The final product A formed in the following multistep reaction sequence is\n(1) (2)\n(3) (4)"
+  },
+  {
+    "group_id": "RG0005",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Chemistry",
+    "representative": "JEE_MAIN_2024_01-29_SHIFT2_Q53",
+    "members": [
+      "JEE_MAIN_2024_01-29_SHIFT2_Q53",
+      "JEE_MAIN_2024_01-30_SHIFT1_Q53"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_01-29_SHIFT2",
+      "JEE_MAIN_2024_01-30_SHIFT1"
+    ],
+    "years": [
+      2024
+    ],
+    "sample_text": "The total number of anti bonding molecular orbitals, formed from 2s and 2p atomic orbitals in a diatomic\nmolecule is _____________."
+  },
+  {
+    "group_id": "RG0006",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Physics",
+    "representative": "JEE_MAIN_2024_04-04_SHIFT2_Q8",
+    "members": [
+      "JEE_MAIN_2024_04-04_SHIFT2_Q8",
+      "JEE_MAIN_2024_04-09_SHIFT1_Q8"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_04-04_SHIFT2",
+      "JEE_MAIN_2024_04-09_SHIFT1"
+    ],
+    "years": [
+      2024
+    ],
+    "sample_text": "A sample of gas at temperature T is adiabatically expanded to double its volume. Adiabatic constant for the gas\nis γ = 3/2. The work done by the gas in the process is: (μ = 1 mole)\n(1) RT[1 −2√2] (2) RT[√2 −2]\n(3) RT[2 −√2] (4) RT[2√2 −1]"
+  },
+  {
+    "group_id": "RG0007",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Physics",
+    "representative": "JEE_MAIN_2024_04-06_SHIFT1_Q4",
+    "members": [
+      "JEE_MAIN_2024_04-06_SHIFT1_Q4",
+      "JEE_MAIN_2024_04-09_SHIFT1_Q3"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_04-06_SHIFT1",
+      "JEE_MAIN_2024_04-09_SHIFT1"
+    ],
+    "years": [
+      2024
+    ],
+    "sample_text": "A light string passing over a smooth light pulley connects two blocks of masses m1 and m2 (where m2 > m1).\nIf the acceleration of the system is √2g, then the ratio of the masses m1m2 is:\n(1) √5−11+√5 (2) √2+1√2−1\n(3) 1+√5 (4) √3+1\n√2−1 √2−1"
+  },
+  {
+    "group_id": "RG0008",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Mathematics",
+    "representative": "JEE_MAIN_2024_04-06_SHIFT2_Q63",
+    "members": [
+      "JEE_MAIN_2024_04-06_SHIFT2_Q63",
+      "JEE_MAIN_2025_01-29_SHIFT2_Q7"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_04-06_SHIFT2",
+      "JEE_MAIN_2025_01-29_SHIFT2"
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "sample_text": "If all the words with or without meaning made using all the letters of the word \"NAGPUR\" are arranged as in a\ndictionary, then the word at 315th position in this arrangement is:\n(1) NRAGUP (2) NRAPUG\n(3) NRAPGU (4) NRAGPU"
+  },
+  {
+    "group_id": "RG0009",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Mathematics",
+    "representative": "JEE_MAIN_2024_04-06_SHIFT2_Q70",
+    "members": [
+      "JEE_MAIN_2024_04-06_SHIFT2_Q70",
+      "JEE_MAIN_2025_01-22_SHIFT1_Q21"
+    ],
+    "papers": [
+      "JEE_MAIN_2024_04-06_SHIFT2",
+      "JEE_MAIN_2025_01-22_SHIFT1"
+    ],
+    "years": [
+      2024,
+      2025
+    ],
+    "sample_text": "If A is a square matrix of order 3 such that det(A) = 3 and\ndet (adj (−4 adj (−3 adj (3 adj ((2 A)−1))))) = 2m3n, then m + 2n is equal to:\n(1) 2 (2) 3\n(3) 6 (4) 4"
+  },
+  {
+    "group_id": "RG0010",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Mathematics",
+    "representative": "JEE_MAIN_2025_01-24_SHIFT2_Q9",
+    "members": [
+      "JEE_MAIN_2025_01-24_SHIFT2_Q9",
+      "JEE_MAIN_2025_01-28_SHIFT1_Q21"
+    ],
+    "papers": [
+      "JEE_MAIN_2025_01-24_SHIFT2",
+      "JEE_MAIN_2025_01-28_SHIFT1"
+    ],
+    "years": [
+      2025
+    ],
+    "sample_text": "Let [x] denote the greatest integer function, and let m and n respectively be the numbers of the points, where the\nfunction f(x) = [x] + |x −2|, −2 < x < 3, is not continuous and not differentiable. Then m + n is equal to:\n(1) 6 (2) 8\n(3) 9 (4) 7"
+  }
+]

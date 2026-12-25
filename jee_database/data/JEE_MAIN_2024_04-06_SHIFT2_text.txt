@@ -1,0 +1,111 @@
+Q1. Given below are two statements : Statement (I) : Dimensions of specific heat is 
+. Statement (II) :
+Dimensions of gas constant is 
+. In the light of the above statements, choose the most
+appropriate answer from the options given below.
+(1) Both statement (I) and statement (II) are correct
+(2) Statement (I) is correct but statement (II) is
+incorrect
+(3) Both statement (I) and statement (II) are incorrect
+Statement (I) is incorrect but statement (II) is
+correct
+(4) Statement (I) is incorrect but statement (II) is
+correct
+Q2. A body projected vertically upwards with a certain speed from the top of a tower reaches the ground in 
+. If it
+is projected vertically downwards from the same point with the same speed, it reaches the ground in 
+. Time
+required to reach the ground, if it is dropped from the top of the tower, is :
+(1)
+(2)
+(3)
+(4)
+Q3. A body of weight 
+ is suspended from a tree branch through a chain of mass 
+. The branch pulls the
+chain by a force equal to (if 
+ ) :
+(1)
+(2)
+(3)
+(4)
+Q4. A car of 
+ is taking turn on a banked road of radius 
+ and angle of banking 
+. If coefficient of static
+friction is 0.2 then the maximum speed with which car can negotiate the turn safely:
+(1)
+(2)
+(3)
+(4)
+Q5. When kinetic energy of a body becomes 36 times of its original value, the percentage increase in the momentum
+of the body will be:
+(1)
+(2)
+(3)
+(4)
+Q6. Assuming the earth to be a sphere of uniform mass density, a body weighed 
+ on the surface of earth. How
+much it would weigh at R/4 depth under surface of earth ?
+(1)
+(2)
+(3)
+(4)
+Q7. Pressure inside a soap bubble is greater than the pressure outside by an amount : (given : 
+ Radius of bubble
+ Surface tension of bubble)
+(1)
+(2)
+(3)
+(4)
+Q8. A total of 
+ heat is given to one mole of helium kept in a cylinder. The temperature of helium increases by
+. The work done by the gas is: Given, 
+.
+ 
+ [L2 T−2 K−1]
+[ML2 T−1 K−1]
+t1
+t2
+√t1t2
+√t1 + t2
+√t1 −t2
+√t1
+t2
+200 N
+10 kg
+g = 10 m/s2
+100 N
+200 N
+300 N
+150 N
+800 kg
+300 m
+30∘
+(g = 10 m/s2, √3 = 1.73)
+264 m/s
+51.4 m/s
+70.4 m/s
+102.8 m/s
+6%
+600%
+60%
+500%
+300 N
+75 N
+300 N
+375 N
+225 N
+R =
+S =
+2S
+R
+4R
+S
+S
+R
+4 S
+R
+48 J
+2∘C
+R = 8.3 J K−1 mol−1

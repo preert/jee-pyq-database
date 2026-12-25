@@ -1,0 +1,96 @@
+Q1. In an experiment to measure focal length 
+ of convex lens, the least counts of the measuring scales for the
+position of object 
+ and for the position of image 
+ are 
+ and 
+, respectively. The error in the
+measurement of the focal length of the convex lens will be:
+(1)
+(2)
+(3)
+(4)
+Q2. The equation of stationary wave is : 
+ Which of the following is NOT correct :
+(1) The dimensions of 
+ is [T]
+(2) The dimensions of  is 
+(3) The dimensions of  is [L]
+(4) The dimensions of 
+ is [L]
+Q3. A body travels 
+ in 
+ second and 
+ in 
+ second. The acceleration is :
+(1)
+(2)
+(3)
+(4)
+Q4. The co-ordinates of a particle moving in 
+ plane are given by : 
+. The motion of the
+particle is :
+(1) uniformly accelerated having motion along a
+parabolic path.
+(2) uniform motion along a straight line.
+(3) uniformly accelerated having motion along a
+straight line.
+(4) non-uniformly accelerated.
+Q5. A wooden block, initially at rest on the ground, is pushed by a force which increases linearly with time . Which
+of the following curve best describes acceleration of the block with time:
+(1)
+(2)
+(3)
+(4)
+Q6. If a rubber ball falls from a height  and rebounds upto the height of 
+. The percentage loss of total energy of
+the initial system as well as velocity ball before it strikes the ground, respectively, are :
+(1)
+(2)
+(3)
+(4)
+ 
+ (f)
+(u)
+(v)
+Δu
+Δv
+2f [ Δu
+u + Δv
+v ]
+Δu
+u + Δv
+v
+f 2 [ Δu
+u2 + Δv
+v2 ]
+f [ Δu
+u + Δv
+v ]
+y = 2a sin ( 2πnt
+λ ) cos ( 2πx
+λ ). 
+n/λ
+n
+[LT−1]
+x
+nt
+102.5 m
+nth 
+115.0 m
+(n + 2)th 
+6.25 m/s2
+12.5 m/s2
+9 m/s2
+5 m/s2
+x −y
+x = 2 + 4t, y = 3t + 8t2
+t
+h
+h/2
+50%, √2gh
+50%, √gh
+40%, √2gh
+50%, √gh
+2

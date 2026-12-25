@@ -1,0 +1,124 @@
+Q1. The resistance 
+, where 
+ and 
+, the percentage error in the
+measurement of  is :
+(1)
+(2)
+(3)
+(4)
+Q2. A body starts moving from rest with constant acceleration covers displacement 
+ in first 
+ seconds and
+ in first  seconds. The displacement 
+ will be made in time :
+(1)
+(2)
+(3)
+(4)
+Q3. If the radius of curvature of the path of two particles of same mass are in the ratio 
+, then in order to have
+constant centripetal force, their velocities will be in the ratio of:
+(1)
+(2)
+(3)
+(4)
+Q4. A block of mass 
+ slides over a distance of 
+ on a horizontal surface. If the co-efficient of friction
+between the surfaces is 
+ , then the work done against friction (in ) is:
+(1)
+(2)
+(3)
+(4)
+Q5. The potential energy function (in  ) of a particle in a region of space is given as 
+. Here
+ and  are in meter. The magnitude of  - component of force (in  ) acting on the particle at point
+ is:
+(1)
+(2)
+(3)
+(4)
+Q6. At what distance above and below the surface of the earth a body will have same weight? (Take radius of earth
+as )
+(1)
+(2)
+(3)
+(4)
+Q7. Given below are two statements:
+Statement I : If a capillary tube is immersed first in cold water and then in hot water, the height of capillary rise
+will be smaller in hot water.
+Statement II : If a capillary tube is immersed first in cold water and then in hot water, the height of capillary rise
+will be smaller in cold water.
+In the light of the above statements, choose the most appropriate from the options given below
+(1) Both Statement I and Statement II are true
+(2) Both Statement I and Statement II are false
+(3) Statement I is true but Statement II is false
+(4) Statement I is false but Statement II is true
+Q8. A thermodynamic system is taken from an original state 
+ to an intermediate state 
+ by a linear process as
+shown in the figure. Its volume is then reduced to the original value from 
+ to 
+ by an isobaric process. The
+total work done by the gas from  to  and  to  would be :
+ 
+ R = V
+I
+V = (200 ± 5) V
+I = (20 ± 0. 2) A
+R
+3. 5%
+7%
+3%
+5. 5%
+S1
+(p −1)
+S2
+p
+S1 + S2
+(2p + 1) s
+√(2p2 −2p + 1) s
+(2p −1) s
+(2p2 −2p + 1) s
+3 :  4
+√3 : 2
+1 : √3
+√3 : 1
+2 : √3
+100  kg
+10 m
+0. 4
+J
+4200
+3900
+4000
+4500
+J
+U = (2x2 + 3y3 + 2z)
+x,  y
+z
+x
+N
+P(1,  2,  3) m
+2
+6
+4
+8
+R
+√5R −R
+√3R−R
+2
+R
+2
+√5R−R
+2
+A
+B
+B
+C
+A
+B
+B
+C

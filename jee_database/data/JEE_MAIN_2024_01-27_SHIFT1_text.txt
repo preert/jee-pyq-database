@@ -1,0 +1,124 @@
+Q1. Given below are two statements:
+Statement (I) : Planck's constant and angular momentum have the same dimensions.
+Statement (II) : Linear momentum and moment of force have the same dimensions.
+In light of the above statements, choose the correct answer from the options given below :
+(1) Statement I is true but Statement II is false
+(2) Both Statement I and Statement II are false
+(3) Both Statement I and Statement II are true
+(4) Statement I is false but Statement II is true
+Q2. Position of an ant (  in metres) moving in 
+ plane is given by 
+ (where  is in second). The
+magnitude and direction of velocity of the ant at 
+ will be :
+(1)
+ in y-direction
+(2)
+ in -direction
+(3)
+ in z-direction
+(4)
+ in -direction
+Q3. A train is moving with a speed of 
+ on rails which are 
+ apart. To negotiate a curve radius 
+,
+the height by which the outer rail should be raised with respect to the inner rail is (Given, 
+ 
+):
+(1)
+(2)
+(3)
+(4)
+Q4. Two bodies of mass 
+ and 
+ are moving with equal kinetic energies. The ratio of magnitude of their linear
+momentum is :
+(1)
+(2)
+(3)
+(4)
+Q5. A body of mass 
+ is moving horizontally with a velocity 
+. If 
+ extra mass is added, the
+final velocity (in 
+) is:
+(1)
+(2)
+(3)
+(4)
+Q6. The acceleration due to gravity on the surface of earth is . If the diameter of earth reduces to half of its original
+value and mass remains constant, then acceleration due to gravity on the surface of earth would be :
+(1)
+(2)
+(3)
+(4)
+Q7. Given below are two statements :
+Statement (I) : Viscosity of gases is greater than that of liquids.
+Statement (II) : Surface tension of a liquid decreases due to the presence of insoluble impurities.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Statement I is correct but statement II is incorrect (2) Statement I is incorrect but Statement II is correct
+(3) Both Statement I and Statement II are incorrect
+(4) Both Statement I and Statement II are correct
+Q8.
+ air is heated at constant volume through 
+. The specific heat of air at constant volume is
+ and 
+. The change in its internal energy is approximately.
+(1)
+(2)
+(3)
+(4)
+Q9. The average kinetic energy of a monatomic molecule is 
+ at temperature:
+ 
+ S
+Y −Z
+S = 2t2ˆj + 5ˆk
+t
+t = 1 s
+16 m s−1
+4 m s−1
+x
+9 m s−1
+4 m s−1
+y
+12 m s−1
+1. 5 m
+400 m
+g = 10 m s−2
+6. 0  cm
+5. 4  cm
+4. 8  cm
+4. 2  cm
+4 g
+25 g
+3 : 5
+5 : 4
+2 : 5
+4 : 5
+1000  kg
+6 m s−1
+200  kg
+m s−1
+6
+2
+3
+5
+g
+g
+4
+2g
+g
+2
+4g
+0. 08  kg
+5°C
+0. 17  kcal   kg−1  °C−1
+1 J = 4. 18  joule   cal−1
+318 J
+298 J
+284 J
+142 J
+0. 414  eV

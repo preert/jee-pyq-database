@@ -1,0 +1,39 @@
+Q1. If the percentage errors in measuring the length and the diameter of a wire are 0 . 1% each. The percentage error
+in measuring its resistance will be:
+(1) 0 . 2%
+(2) 0 . 3%
+(3) 0 . 1%
+(4) 0 . 144%
+Q2. A force is represented by 𝐹= 𝑎𝑥2 + 𝑏𝑡
+1
+2, where 𝑥=  distance and 𝑡=  time. The dimensions of 𝑏2
+𝑎 are :
+(1) [𝑀𝐿3   𝑇  – 3 ]
+(2) [𝑀𝐿𝑇– 2]
+(3) [𝑀𝐿– 1   𝑇– 1]
+(4) [𝑀𝐿2   𝑇– 3]
+Q3. The relation between time ‘𝑡’ and distance ‘𝑥’ is 𝑡= 𝛼𝑥2 + 𝛽𝑥, where 𝛼 and 𝛽 are constants. The relation
+between acceleration 𝑎 and velocity 𝑣 is:
+(1) 𝑎= - 2𝛼𝑣3
+(2) 𝑎= - 5𝛼𝑣5
+(3) 𝑎= - 3𝛼𝑣2
+(4) 𝑎= - 4𝛼𝑣4
+Q4. A small steel ball is dropped into a long cylinder containing glycerine. Which one of the following is the correct
+representation of the velocity time graph for the transit of the ball?
+(1)
+(2)
+(3)
+(4)
+Q5. In the given arrangement of a doubly inclined plane two blocks of masses 𝑀 and 𝑚 are placed. The blocks are
+connected by a light string passing over an ideal pulley as shown. The coefficient of friction between the surface
+of the plane and the blocks is 0 . 25. The value of 𝑚, for which 𝑀= 10   kg  will move down with an
+acceleration of 2   m   s-2, is: (take 𝑔= 10   m   s-2 and tan   37° =
+3
+4)
+(1) 9   kg
+(2) 4 . 5   kg
+(3) 6 . 5   kg
+(4) 2 . 25   kg
+Q6. A coin is placed on a disc. The coefficient of friction between the coin and the disc is 𝜇. If the distance of the
+coin from the center of the disc is 𝑟, the maximum angular velocity which can be given to the disc, so that the
+coin does not slip away, is :

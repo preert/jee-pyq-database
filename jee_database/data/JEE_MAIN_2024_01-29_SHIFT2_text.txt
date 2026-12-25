@@ -1,0 +1,109 @@
+Q1. A physical quantity 
+ is found to depend on quantities 
+ by the relation 
+. The percentage error in
+ and  are 
+ and 
+ respectively. Then, the percentage error in 
+ is:
+(1)
+(2)
+(3)
+(4)
+Q2. A particle is moving in a straight line. The variation of position  as a function of time  is given as
+. The velocity of the body when its acceleration becomes zero is:
+(1)
+(2)
+(3)
+(4)
+Q3. A stone of mass 
+ is tied to a string and moved in a vertical circle of radius 
+ making 
+. The
+tension in the string, when the stone is at the lowest point is (if 
+ and 
+)
+(1)
+(2)
+(3)
+(4)
+Q4. The bob of a pendulum was released from a horizontal position. The length of the pendulum is 
+. If it
+dissipates 
+ of its initial energy against air resistance, the speed with which the bob arrives at the lowest
+point is: [Use, 
+ ]
+(1)
+(2)
+(3)
+(4)
+Q5. A bob of mass 
+ is suspended by a light string of length . It is imparted a minimum horizontal velocity at the
+lowest point 
+ such that it just completes half circle reaching the top most position 
+. The ratio of kinetic
+energies 
+ is :
+(1)
+(2)
+(3)
+(4)
+Q6. A planet takes 
+ days to complete one revolution around the Sun. If the distance of the planet from Sun is
+reduced to one fourth of the original distance, how many days will it take to complete one revolution?
+(1)
+(2)
+(3)
+(4)
+ 
+ Q
+a,  b,  c
+Q = a4b3
+c2
+a,  b
+c
+3%,  4%
+5%
+Q
+66%
+43%
+34%
+14%
+x
+t
+x = (t3 −6t2 + 20t + 15) m
+4 m s−1
+8 m s−1
+10 m s−1
+6 m s−1
+900 g
+1 m
+10  rpm
+π2 = 9. 8
+g = 9. 8 m s−2
+97 N
+9. 8 N
+8. 82 N
+17. 8 N
+10 m
+10%
+g = 10 m s−2
+6√5 m s−1
+5√6 m s−1
+5√5 m s−1
+2√5 m s−1
+m
+L
+A
+B
+( K.E. )A
+( K.E. )B
+3 : 2
+5 : 1
+2 : 5
+1 : 5
+200
+25
+50
+100
+20

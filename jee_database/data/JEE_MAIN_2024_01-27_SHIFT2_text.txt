@@ -1,0 +1,53 @@
+Q1. The equation of state of a real gas is given by 𝑃+ 𝑎
+𝑉2 (𝑉- 𝑏) = 𝑅𝑇, where 𝑃,   𝑉 and 𝑇 are pressure, volume
+and temperature respectively and 𝑅 is the universal gas constant. The dimensions of 
+a
+b2 is similar to that of :
+(1) 𝑃𝑉
+(2) 𝑃
+(3) 𝑅𝑇
+(4) 𝑅
+Q2. A bullet is fired into a fixed target looses one third of its velocity after travelling 4   cm. It penetrates further
+𝐷× 10-3   m before coming to rest. The value of 𝐷 is :
+(1) 32
+(2) 5
+(3) 3
+(4) 4
+Q3. Given below are two statements :
+Statement (I) : The limiting force of static friction depends on the area of contact and independent of materials.
+Statement (II) : The limiting force of kinetic friction is independent of the area of contact and depends on
+materials.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) Statement I is correct but Statement II is incorrect (2) Statement I is incorrect but Statement II is correct
+(3) Both Statement I and Statement II are incorrect
+(4) Both Statement I and Statement II are correct
+Q4. A ball suspended by a thread swings in a vertical plane so that its magnitude of acceleration in the extreme
+position and lowest position are equal. The angle ( θ ) of thread deflection in the extreme position will be :
+(1) tan-1 ( √2 )
+(2) 2tan-11
+2
+(3) tan-11
+2
+(4) 2tan-1 1
+√5
+Q5. A heavy iron bar of weight 12   kg is having its one end on the ground and the other on the shoulder of a man.
+The rod makes an angle 60° with the horizontal, the normal force applied by the man on bar is:
+(1) 6   kg - wt
+(2) 12   kg - wt
+(3) 3   kg - wt
+(4) 6√3   kg - wt
+Q6. Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).
+Assertion (A) : The angular speed of the moon in its orbit about the earth is more than the angular speed of the
+earth in its orbit about the sun.
+Reason (R): The moon takes less time to move around the earth than the time taken by the earth to move
+around the sun.
+In the light of the above statements, choose the most appropriate answer from the options given below :
+(1) (A) is correct but (R) is not correct
+(2) Both (A) and (R) are correct and (R) is the correct
+explanation of A.
+(3) Both (A) and (R) are correct but (R) is not the
+correct explanation of A.
+(4) (A) is not correct but (R) is correct
+Q7. Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R)
+Assertion (A) : The property of body, by virtue of which it tends to regain its original shape when the external
+force is removed, is Elasticity.

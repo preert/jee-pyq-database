@@ -1,0 +1,144 @@
+Q1. The dimensional formula of latent heat is :
+(1)
+(2)
+(3)
+(4)
+Q2. A particle moving in a straight line covers half the distance with speed 
+. The other half is covered in two
+equal time intervals with speeds 
+ and 
+ respectively. The average speed of the particle during the
+motion is :
+(1)
+(2)
+(3)
+(4)
+Q3. A light unstretchable string passing over a smooth light pulley connects two blocks of masses 
+ and 
+. If the
+acceleration of the system is 
+, then the ratio of the masses 
+ is :
+(1)
+(2)
+(3)
+(4)
+Q4. A particle of mass 
+ moves on a straight line with its velocity increasing with distance according to the
+equation 
+, where  is a constant. The total work done by all the forces applied on the particle during
+its displacement from 
+ to 
+, will be :
+(1)
+(2)
+(3)
+(4)
+Q5. A heavy iron bar, of weight 
+ is having its one end on the ground and the other on the shoulder of a person.
+The bar makes an angle  with the horizontal. The weight experienced by the person is :
+(1)
+(2)
+(3) W
+(4)
+Q6. An astronaut takes a ball of mass 
+ from earth to space. He throws the ball into a circular orbit about earth at an
+altitude of 
+. From earth's surface to the orbit, the change in total mechanical energy of the ball is
+. The value of  is (take 
+ :
+(1) 10
+(2) 12
+(3) 9
+(4) 11
+Q7. A sphere of relative density  and diameter 
+ has concentric cavity of diameter . The ratio of 
+, if it just
+floats on water in a tank is :
+(1)
+(2)
+(3)
+(4)
+Q8. A sample of 1 mole gas at temperature  is adiabatically expanded to double its volume. If adiabatic constant
+for the gas is 
+, then the work done by the gas in the process is:
+(1)
+(2)
+(3) RT 
+(4)
+Q9. The volume of an ideal gas 
+ is changed adiabatically from 5 litres to 4 litres. The ratio of initial
+pressure to final pressure is:
+ 
+ [ML2 T−2]
+[M0 L2 T−2]
+[MLT−2]
+[M∘LT−2]
+6 m/s
+9 m/s
+15 m/s
+10 m/s
+8 m/s
+9.2 m/s
+8.8 m/s
+m1
+m2
+g
+8
+m2
+m1
+8 : 1
+5 : 3
+4 : 3
+9 : 7
+m
+v = α√x
+α
+x = 0
+x = d
+m
+2α2 d
+md
+2α2
+2 mα2 d
+mα2 d
+2
+W
+θ
+W cos θ
+W
+2
+W sin θ
+m
+318.5 km
+x GMem
+21Re
+x
+Re = 6370 km)
+σ
+D
+d
+D
+d
+( σ−2
+σ+2 )
+1/3
+(
+σ
+σ−1 )1/3
+( σ−1
+σ )
+1/3
+( σ+1
+σ−1 )
+1/3
+T
+γ = 3
+2
+R
+T [2 −√2]
+T
+R [2 + √2]
+[2 −√2]
+RT[2 + √2]
+(γ = 1.5)

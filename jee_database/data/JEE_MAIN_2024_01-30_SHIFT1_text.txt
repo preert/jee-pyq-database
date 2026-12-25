@@ -1,0 +1,98 @@
+Q1. Match List-I with List-II. 
+(1) A-II, B-I, C-IV, D-III
+(2) A-I, B-II, C-III, D-IV
+(3) A-III, B-IV, C-II, D-I
+(4) A-IV, B-III, C-II, D-I
+Q2. A particle of mass 
+ projected with a velocity  making an angle of 
+ with the horizontal. The magnitude of
+angular momentum of the projectile about the point of projection when the particle is at its maximum height 
+is :
+(1)
+(2)
+(3)
+(4) zero
+Q3. All surfaces shown in figure are assumed to be frictionless and the pulleys and the string are light. The
+acceleration of the block of mass 
+ is:
+(1)
+(2)
+(3)
+(4)
+Q4. A particle is placed at the point 
+ of a frictionless track 
+ as shown in figure. It is gently pushed towards
+right. The speed of the particle when it reaches the point  is: Take 
+.
+(1)
+(2)
+(3)
+(4)
+Q5. A spherical body of mass 
+ is dropped from a height of 
+ from the ground. After hitting the ground, the
+body rebounds to a height of 
+. The impulse of force imparted by the ground to the body is given by: (given
+)
+(1)
+(2)
+(3)
+(4)
+ 
+ List-I 
+ List-II 
+ A. 
+ Coefficient of viscosity 
+ I. 
+[ML2  T−2]
+ B. 
+ Surface Tension 
+ II. 
+[ML2  T−1]
+ C. 
+ Angular momentum 
+ III. 
+[ML−1  T−1]
+ D. 
+ Rotational kinetic energy 
+ IV. 
+[ML0  T−2]
+m
+u
+30°
+h
+√3
+16
+mu3
+g
+√3
+2
+mu2
+g
+mu3
+√2g
+2  kg
+g
+g
+3
+g
+2
+g
+4
+A
+ABC
+B
+(
+g = 10 m s−2)
+20 m s−1
+√10 m s−1
+2√10  m s−1
+10  m s−1
+100 g
+10 m
+5 m
+g = 9. 8 m s−2
+4. 32  kg  m s−1
+43. 2  kg  m s−1
+23. 9  kg  m s−1
+2. 39  kg  m s−1

@@ -1,0 +1,9 @@
+[project]
+name = "jee-questions-mcp"
+version = "1.0.0"
+description = "MCP server for querying a JEE Main previous-year question database (chapter/topic/repeats/diagrams/answers)."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+jee-questions-mcp = "server:main"
