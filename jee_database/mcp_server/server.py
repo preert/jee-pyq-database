@@ -23,14 +23,16 @@ import traceback
 from pathlib import Path
 from typing import Any
 
-# Resolve DB: env JEE_DB > <clone>/jee_database/data/jee_questions.db > next to server
+# Resolve DB: env JEE_DB > <repo>/jee_database/data/jee_questions.db
+# server.py lives at <repo>/jee_database/mcp_server/server.py
 _HERE = Path(__file__).resolve().parent
-# parents[2] == repo root when server lives at <root>/jee_database/mcp_server/server.py
-ROOT = _HERE.parents[1].parent if len(_HERE.parents) >= 2 else _HERE
+_REPO = _HERE.parent.parent                 # <repo>
+_DATA = _HERE.parent / "data" / "jee_questions.db"  # <repo>/jee_database/data/jee_questions.db
+
 _CANDIDATES = [
     os.environ.get("JEE_DB"),
-    str(_HERE.parents[1] / "data" / "jee_questions.db"),          # <root>/jee_database/data/...
-    str(ROOT / "jee_database" / "data" / "jee_questions.db"),     # <root>/jee_database/data/...
+    str(_DATA),
+    str(_REPO / "jee_database" / "data" / "jee_questions.db"),
     str(_HERE / "jee_questions.db"),
 ]
 DB_PATH = None
@@ -42,8 +44,10 @@ for _c in _CANDIDATES:
         DB_PATH = _p
         break
 if DB_PATH is None:
-    # fall back to the canonical expected location (will error nicely in db())
-    DB_PATH = Path(os.environ.get("JEE_DB") or str(_HERE.parents[1] / "data" / "jee_questions.db")).expanduser().resolve()
+    DB_PATH = Path(os.environ.get("JEE_DB") or str(_DATA)).expanduser().resolve()
+
+# repo root (used to absolutize relative image/crop paths stored in the DB)
+ROOT = _REPO
 
 SERVER_NAME = "jee-questions"
 SERVER_VERSION = "1.0.0"
