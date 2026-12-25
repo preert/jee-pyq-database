@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JEE PYQ Paper Builder</title>
+  <style>
+    :root { --bg:#f6f7fb; --card:#fff; --ink:#1a1f2b; --muted:#667085; --line:#d9deea; --accent:#1f6feb; --accent2:#0f766e; --danger:#b42318; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+    header { padding:18px 22px; background:#111827; color:#fff; }
+    header h1 { margin:0; font-size:22px; }
+    header p { margin:6px 0 0; color:#cbd5e1; font-size:13px; }
+    .wrap { display:grid; grid-template-columns: 360px 1fr; gap:16px; padding:16px; align-items:start; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+    .card h2 { margin:0 0 10px; font-size:15px; }
+    .card h3 { margin:14px 0 8px; font-size:13px; color:#344054; }
+    label { display:block; font-size:12px; color:#344054; margin:8px 0 4px; }
+    select, input[type="text"], input[type="number"] { width:100%; padding:8px 9px; border:1px solid #cfd5e2; border-radius:7px; font-size:13px; background:#fff; }
+    .row { display:flex; gap:8px; }
+    .row > * { flex:1; }
+    button { padding:8px 12px; border:1px solid #bfc8da; background:#fff; border-radius:7px; font-size:13px; cursor:pointer; }
+    button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+    button.green { background:var(--accent2); color:#fff; border-color:var(--accent2); }
+    button:disabled { opacity:.55; cursor:not-allowed; }
+    .muted { color:var(--muted); font-size:12px; }
+    .pill { display:inline-block; padding:2px 8px; border-radius:999px; background:#eef2ff; color:#3730a3; font-size:11px; margin-right:4px; }
+    .pill.rep { background:#fef3c7; color:#92400e; }
+    .pill.diag { background:#ecfdf3; color:#166534; }
+    .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:10px; }
+    .toolbar .spacer { flex:1; }
+    .qitem { border:1px solid var(--line); border-radius:8px; padding:10px; margin-bottom:10px; background:#fff; }
+    .qitem.selected { border-color:#93b4ff; background:#f7faff; }
+    .qhead { display:flex; gap:10px; align-items:flex-start; }
+    .qhead input[type="checkbox"] { width:18px; height:18px; margin-top:2px; }
+    .qmeta { font-size:12px; color:var(--muted); margin-top:2px; line-height:1.5; }
+    .qtext { font-size:13px; margin:8px 0; white-space:pre-wrap; line-height:1.45; }
+    .cropwrap { margin-top:8px; border:1px solid #e5e7eb; background:#fafafa; padding:6px; border-radius:6px; overflow:auto; }
+    .cropwrap img { max-width:100%; height:auto; display:block; }
+    .crop-toggle { font-size:12px; color:var(--accent); cursor:pointer; user-select:none; }
+    .chap-list { max-height:260px; overflow:auto; border:1px solid var(--line); border-radius:7px; padding:6px; background:#fcfcfd; }
+    .chap-item { display:flex; gap:8px; align-items:flex-start; padding:4px 2px; font-size:12px; }
+    .chap-item input { margin-top:2px; }
+    .chap-count { color:var(--muted); margin-left:auto; white-space:nowrap; }
+    .status { font-size:12px; color:var(--muted); margin-top:8px; min-height:18px; }
+    .err { color:var(--danger); }
+    .small { font-size:11px; color:var(--muted); }
+    .topbar { display:flex; gap:8px; align-items:center; margin-bottom:10px; flex-wrap:wrap; }
+    .stat { font-size:13px; color:#344054; }
+    details { margin-top:8px; }
+    summary { cursor:pointer; font-size:12px; color:#344054; }
+    @media (max-width: 980px) { .wrap { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JEE PYQ Paper Builder</h1>
+    <p>Filter by chapter/topic, pick questions, and generate a clean PDF (MathonGo watermark removed from crops).</p>
+  </header>
+
+  <div class="wrap">
+    <div class="left">
+      <div class="card">
+        <h2>1. Filter / pick by chapter</h2>
+        <label>Subject</label>
+        <select id="subject">
+          <option value="">All subjects</option>
+          <option>Physics</option>
+          <option>Chemistry</option>
+          <option>Mathematics</option>
+        </select>
+        <label>Year</label>
+        <select id="year">
+          <option value="">All years</option>
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+        </select>
+        <div class="row">
+          <div>
+            <label>Type</label>
+            <select id="qtype">
+              <option value="">MCQ + Numerical</option>
+              <option value="MCQ">MCQ</option>
+              <option value="Numerical">Numerical</option>
+            </select>
+          </div>
+          <div>
+            <label>Diagram</label>
+            <select id="hasDiagram">
+              <option value="">Any</option>
+              <option value="1">Diagram-based</option>
+              <option value="0">No diagram</option>
+            </select>
+          </div>
+        </div>
+        <label><input type="checkbox" id="repeatedOnly" /> Repeated questions only</label>
+
+        <h3>Chapters (select to build from chapters)</h3>
+        <div class="muted" style="margin-bottom:6px;">Pick one or more chapters, then "Add chapter questions" or "Generate PDF from chapters".</div>
+        <div id="chapList" class="chap-list"><div class="muted">Loading chapters…</div></div>
+        <div class="row" style="margin-top:8px;">
+          <div>
+            <label>Questions per chapter (0 = all)</label>
+            <input type="number" id="perChapter" min="0" value="0" />
+          </div>
+          <div>
+            <label>Order</label>
+            <select id="pickOrder">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="random">Random</option>
+            </select>
+          </div>
+        </div>
+        <div class="toolbar" style="margin-top:10px;">
+          <button id="addChapterQs" class="green">Add chapter questions to selection</button>
+        </div>
+        <div class="toolbar">
+          <button id="genFromChapters" class="primary">Generate PDF from chapters</button>
+        </div>
+        <div id="chapStatus" class="status"></div>
+      </div>
+
+      <div class="card" style="margin-top:16px;">
+        <h2>2. PDF options</h2>
+        <label>Paper title</label>
+        <input type="text" id="pdfTitle" value="JEE Main Practice Paper" />
+        <label>Subtitle (optional)</label>
+        <input type="text" id="pdfSubtitle" placeholder="e.g. Physics - Current Electricity" />
+        <label><input type="checkbox" id="includeAnswers" checked /> Include answer key page</label>
+        <label><input type="checkbox" id="cleanCrops" checked /> Remove MathonGo watermark / clean crop edges</label>
+        <label>File name</label>
+        <input type="text" id="pdfName" value="jee_practice_paper" />
+        <div class="toolbar" style="margin-top:12px;">
+          <button id="genSelected" class="primary">Generate PDF from selected (<span id="selCountBtn">0</span>)</button>
+        </div>
+        <div id="pdfStatus" class="status"></div>
+        <p class="small">Tip: if question text looks garbled (fractions/roots), the crop image is the source of truth. The PDF uses the crop image.</p>
+      </div>
+    </div>
+    <div class="right">
+      <div class="card">
+        <div class="topbar">
+          <h2 style="margin:0;">3. Browse & select questions</h2>
+          <span class="spacer"></span>
+          <span class="stat">Selected: <b id="selCount">0</b></span>
+          <button id="clearSel">Clear selection</button>
+        </div>
+        <div class="toolbar">
+          <input type="text" id="qsearch" placeholder="Search question text (e.g. capacitor, matrix, SN1)…" style="max-width:360px;" />
+          <button id="loadBtn">Load questions</button>
+          <button id="selectPage">Select all loaded</button>
+          <button id="deselectPage">Deselect all loaded</button>
+          <span class="spacer"></span>
+          <span class="muted" id="resultInfo"></span>
+        </div>
+        <div id="qStatus" class="status"></div>
+        <div id="questions"></div>
+        <div class="toolbar" id="pager" style="display:none;">
+          <button id="prevPage">Prev</button>
+          <span class="muted" id="pageInfo"></span>
+          <button id="nextPage">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+const state = {
+  chapters: [],
+  questions: [],
+  total: 0,
+  offset: 0,
+  limit: 40,
+  selected: new Map(), // id -> question summary
+  lastChapterQuery: null,
+};
+
+const $ = (id) => document.getElementById(id);
+function esc(s){ return (s??'').toString().replace(/[&<>"']/g, c=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c])); }
+
+async function api(url, opts){
+  const r = await fetch(url, opts);
+  const t = await r.text();
+  let d; try { d = JSON.parse(t); } catch { throw new Error(t.slice(0,300)); }
+  if(!r.ok) throw new Error(d.error || JSON.stringify(d));
+  return d;
+}
+
+function selectedIds(){ return Array.from(state.selected.keys()); }
+function refreshSelCount(){
+  $('selCount').textContent = state.selected.size;
+  $('selCountBtn').textContent = state.selected.size;
+}
+
+function getFilters(){
+  return {
+    subject: $('subject').value,
+    year: $('year').value,
+    type: $('qtype').value,
+    has_diagram: $('hasDiagram').value,
+    repeated_only: $('repeatedOnly').checked ? '1' : '',
+    q: $('qsearch').value.trim(),
+  };
+}
+
+async function loadChapters(){
+  const subject = $('subject').value;
+  const url = '/api/chapters' + (subject ? ('?subject=' + encodeURIComponent(subject)) : '');
+  const data = await api(url);
+  state.chapters = data;
+  renderChapters();
+}
+
+function renderChapters(){
+  const box = $('chapList');
+  if(!state.chapters.length){ box.innerHTML = '<div class="muted">No chapters found.</div>'; return; }
+  box.innerHTML = state.chapters.map(c => {
+    const id = 'ch_' + btoa(unescape(encodeURIComponent(c.subject+'||'+c.chapter))).replace(/=/g,'');
+    return `<label class="chap-item">
+      <input type="checkbox" class="chapbox" data-subject="${esc(c.subject)}" data-chapter="${esc(c.chapter)}">
+      <span><b>${esc(c.chapter)}</b><div class="muted">${esc(c.subject)}</div></span>
+      <span class="chap-count">${c.question_count}Q · ${c.repeated} rep</span>
+    </label>`;
+  }).join('');
+}
+
+function selectedChapters(){
+  return Array.from(document.querySelectorAll('.chapbox:checked')).map(el => ({subject: el.dataset.subject, chapter: el.dataset.chapter}));
+}
+
+async function loadQuestions(resetOffset=true){
+  if(resetOffset) state.offset = 0;
+  $('qStatus').textContent = 'Loading…'; $('qStatus').className='status';
+  const f = getFilters();
+  const p = new URLSearchParams();
+  Object.entries(f).forEach(([k,v])=>{ if(v) p.set(k,v); });
+  p.set('limit', state.limit);
+  p.set('offset', state.offset);
+  try {
+    const data = await api('/api/questions?' + p.toString());
+    state.questions = data.questions;
+    state.total = data.total;
+    renderQuestions();
+    $('resultInfo').textContent = `${data.total} matches`;
+    $('qStatus').textContent = '';
+    $('pager').style.display = data.total > state.limit ? 'flex' : 'none';
+    const start = state.offset + 1;
+    const end = Math.min(state.offset + data.count, data.total);
+    $('pageInfo').textContent = data.total ? `${start}-${end} of ${data.total}` : '0';
+  } catch(e) {
+    $('qStatus').textContent = 'Error: ' + e.message; $('qStatus').className='status err';
+  }
+}
+
+function renderQuestions(){
+  const box = $('questions');
+  if(!state.questions.length){ box.innerHTML = '<div class="muted" style="padding:16px 0;">No questions match the filters.</div>'; return; }
+  box.innerHTML = state.questions.map(q => {
+    const checked = state.selected.has(q.question_id) ? 'checked' : '';
+    const sel = state.selected.has(q.question_id) ? 'selected' : '';
+    const pills = `
+      <span class="pill">${esc(q.subject)}</span>
+      <span class="pill">${esc(q.type)}</span>
+      ${q.has_diagram ? '<span class="pill diag">diagram</span>' : ''}
+      ${q.repeat_count>1 ? `<span class="pill rep">repeated x${q.repeat_count}</span>` : ''}
+    `;
+    const meta = `${esc(q.paper_id)} · Q${q.question_number} · ${esc(q.date)} Shift ${q.shift} · ${esc(q.chapter||'No chapter tag')}${q.answer ? ' · Ans: <b>'+esc(q.answer)+'</b>' : ''}`;
+    const text = (q.question_text||'').slice(0, 500);
+    return `<div class="qitem ${sel}" id="qi_${esc(q.question_id)}">
+      <div class="qhead">
+        <input type="checkbox" ${checked} onchange="toggleSelect('${esc(q.question_id)}', this.checked)">
+        <div style="flex:1;">
+          <div>${pills}</div>
+          <div class="qmeta">${meta}</div>
+        </div>
+      </div>
+      <div class="qtext">${esc(text)}${(q.question_text||'').length>500?'…':''}</div>
+      <details>
+        <summary>Show question crop (cleaned) / raw</summary>
+        <div class="cropwrap">
+          <div class="small" style="margin-bottom:6px;">Cleaned crop (MathonGo watermark removed). <a href="${q.crop_raw_url}" target="_blank">Open raw</a></div>
+          <img loading="lazy" src="${q.crop_url}" alt="question crop" onerror="this.style.display='none'">
+        </div>
+      </details>
+    </div>`;
+  }).join('');
+}
+
+window.toggleSelect = function(id, on){
+  const q = state.questions.find(x=>x.question_id===id) || state.selected.get(id);
+  if(on && q) state.selected.set(id, {question_id:q.question_id, subject:q.subject, chapter:q.chapter});
+  if(!on) state.selected.delete(id);
+  const el = document.getElementById('qi_'+id);
+  if(el) el.classList.toggle('selected', on);
+  refreshSelCount();
+};
+
+async function fetchChapterQuestionIds(chapters){
+  // fetch all matching question IDs for selected chapters (respecting global filters)
+  const f = getFilters();
+  const ids = [];
+  for(const ch of chapters){
+    const p = new URLSearchParams();
+    if(ch.subject) p.set('subject', ch.subject);
+    if(ch.chapter) p.set('chapter', ch.chapter);
+    if(f.year) p.set('year', f.year);
+    if(f.type) p.set('type', f.type);
+    if(f.has_diagram) p.set('has_diagram', f.has_diagram);
+    if(f.repeated_only) p.set('repeated_only', f.repeated_only);
+    p.set('limit', 500);
+    p.set('offset', 0);
+    let offset = 0, total = 1;
+    const picked = [];
+    while(offset < total && offset < 2000){
+      p.set('offset', offset);
+      const data = await api('/api/questions?' + p.toString());
+      total = data.total;
+      picked.push(...data.questions.map(q=>q.question_id));
+      offset += data.count;
+      if(!data.count) break;
+    }
+    // apply per-chapter limit/order
+    let list = picked;
+    const per = parseInt($('perChapter').value || '0', 10);
+    const order = $('pickOrder').value;
+    if(order === 'random') list = list.sort(()=>Math.random()-0.5);
+    else if(order === 'oldest') list = list.reverse(); // API returns newest first
+    // newest = as-is
+    if(per > 0) list = list.slice(0, per);
+    ids.push(...list);
+  }
+  // de-dup preserving order
+  return Array.from(new Set(ids));
+}
+
+async function addChapterQuestions(){
+  const chapters = selectedChapters();
+  if(!chapters.length){ $('chapStatus').textContent = 'Select at least one chapter.'; $('chapStatus').className='status err'; return; }
+  $('chapStatus').textContent = 'Collecting questions…'; $('chapStatus').className='status';
+  try {
+    const ids = await fetchChapterQuestionIds(chapters);
+    ids.forEach(id => state.selected.set(id, {question_id:id}));
+    refreshSelCount();
+    $('chapStatus').textContent = `Added ${ids.length} questions from ${chapters.length} chapter(s). Total selected: ${state.selected.size}.`;
+  } catch(e) {
+    $('chapStatus').textContent = 'Error: ' + e.message; $('chapStatus').className='status err';
+  }
+}
+
+async function generatePdfFromIds(ids){
+  if(!ids.length){ $('pdfStatus').textContent = 'No questions selected.'; $('pdfStatus').className='status err'; return; }
+  $('pdfStatus').textContent = `Generating PDF for ${ids.length} questions…`; $('pdfStatus').className='status';
+  try {
+    const body = {
+      question_ids: ids,
+      title: $('pdfTitle').value || 'JEE Main Practice Paper',
+      subtitle: $('pdfSubtitle').value || '',
+      include_answers: $('includeAnswers').checked,
+      clean: $('cleanCrops').checked,
+      filename: $('pdfName').value || 'jee_practice_paper'
+    };
+    const r = await fetch('/api/generate-pdf', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
+    if(!r.ok){
+      const t = await r.text(); throw new Error(t.slice(0,400));
+    }
+    const blob = await r.blob();
+    const a = document.createElement('a');
+    const url = URL.createObjectURL(blob);
+    a.href = url; a.download = (body.filename || 'jee_practice_paper') + '.pdf';
+    document.body.appendChild(a); a.click(); a.remove();
+    URL.revokeObjectURL(url);
+    $('pdfStatus').textContent = `Downloaded PDF with ${ids.length} questions.`;
+  } catch(e) {
+    $('pdfStatus').textContent = 'Error: ' + e.message; $('pdfStatus').className='status err';
+  }
+}
+
+$('loadBtn').onclick = () => loadQuestions(true);
+$('subject').onchange = () => { loadChapters(); };
+$('prevPage').onclick = () => { state.offset = Math.max(0, state.offset - state.limit); loadQuestions(false); };
+$('nextPage').onclick = () => { state.offset = state.offset + state.limit; loadQuestions(false); };
+$('selectPage').onclick = () => { state.questions.forEach(q=>state.selected.set(q.question_id,{question_id:q.question_id})); renderQuestions(); refreshSelCount(); };
+$('deselectPage').onclick = () => { state.questions.forEach(q=>state.selected.delete(q.question_id)); renderQuestions(); refreshSelCount(); };
+$('clearSel').onclick = () => { state.selected.clear(); renderQuestions(); refreshSelCount(); };
+$('addChapterQs').onclick = addChapterQuestions;
+$('genSelected').onclick = () => generatePdfFromIds(selectedIds());
+$('genFromChapters').onclick = async () => {
+  const chapters = selectedChapters();
+  if(!chapters.length){ $('chapStatus').textContent = 'Select at least one chapter.'; $('chapStatus').className='status err'; return; }
+  $('chapStatus').textContent = 'Collecting chapter questions…'; $('chapStatus').className='status';
+  try {
+    const ids = await fetchChapterQuestionIds(chapters);
+    $('chapStatus').textContent = `Found ${ids.length} questions. Generating PDF…`;
+    await generatePdfFromIds(ids);
+    $('chapStatus').textContent = `PDF generated from ${ids.length} questions across ${chapters.length} chapter(s).`;
+  } catch(e) {
+    $('chapStatus').textContent = 'Error: ' + e.message; $('chapStatus').className='status err';
+  }
+};
+
+loadChapters();
+loadQuestions(true);
+</script>
+</body>
+</html>
