@@ -1,31 +1,32 @@
 {
-  "generated": "2026-12-25 18:34",
-  "papers": 27,
-  "total_questions": 2280,
-  "with_answers": 2280,
+  "generated": "2026-12-30 23:27",
+  "papers": 33,
+  "total_questions": 2623,
+  "with_answers": 2623,
   "by_subject": {
-    "Physics": 760,
-    "Chemistry": 760,
-    "Mathematics": 760
+    "Physics": 905,
+    "Chemistry": 852,
+    "Mathematics": 866
   },
   "by_type": {
-    "MCQ": 1620,
-    "Numerical": 660
+    "MCQ": 1910,
+    "Numerical": 713
   },
   "by_year": {
     "2024": 1530,
-    "2025": 750
+    "2025": 750,
+    "2026": 343
   },
-  "diagram_based": 598,
-  "options_are_diagrams": 90,
-  "diagram_images": 713,
-  "repeat_groups": 10,
-  "repeated_questions": 20,
-  "chapters_tagged": 1596,
-  "build_seconds": 69.4,
+  "diagram_based": 807,
+  "options_are_diagrams": 95,
+  "diagram_images": 1075,
+  "repeat_groups": 11,
+  "repeated_questions": 22,
+  "chapters_tagged": 1818,
+  "build_seconds": 455.3,
   "exports": {
-    "mcq": 1187,
-    "numerical": 495,
-    "diagram_based": 598
+    "mcq": 1297,
+    "numerical": 519,
+    "diagram_based": 807
   }
 }

@@ -158,6 +158,26 @@
     "type": "fuzzy",
     "size": 2,
     "subject": "Mathematics",
+    "representative": "JEE_MAIN_2024_04-06_SHIFT2_Q69",
+    "members": [
+      "JEE_MAIN_2024_04-06_SHIFT2_Q69",
+      "GTM12_MODEL_TEST_2026_01-08_Q56"
+    ],
+    "papers": [
+      "GTM12_MODEL_TEST_2026_01-08",
+      "JEE_MAIN_2024_04-06_SHIFT2"
+    ],
+    "years": [
+      2024,
+      2026
+    ],
+    "sample_text": "Let A = {1, 2, 3, 4, 5}. Let R be a relation on A defined by xRy if and only if 4x ≤5y. Let m be the number\nof elements in R and n be the minimum number of elements from A × A that are required to be added to R to\nmake it a symmetric relation. Then m + n is equal to:\n(1) 25 (2) 24\n(3) 26 (4) 23"
+  },
+  {
+    "group_id": "RG0010",
+    "type": "fuzzy",
+    "size": 2,
+    "subject": "Mathematics",
     "representative": "JEE_MAIN_2024_04-06_SHIFT2_Q70",
     "members": [
       "JEE_MAIN_2024_04-06_SHIFT2_Q70",
@@ -174,7 +194,7 @@
     "sample_text": "If A is a square matrix of order 3 such that det(A) = 3 and\ndet (adj (−4 adj (−3 adj (3 adj ((2 A)−1))))) = 2m3n, then m + 2n is equal to:\n(1) 2 (2) 3\n(3) 6 (4) 4"
   },
   {
-    "group_id": "RG0010",
+    "group_id": "RG0011",
     "type": "fuzzy",
     "size": 2,
     "subject": "Mathematics",
